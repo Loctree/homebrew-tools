@@ -1,9 +1,9 @@
 class Loctree < Formula
   desc "Language-aware codebase analyzer for dead exports and circular imports"
   homepage "https://github.com/Loctree/Loctree"
-  url "https://crates.io/api/v1/crates/loctree/0.6.10/download"
-  sha256 "b97228ccf82ed224c2ccdf43010baab280cb0cc7a29004928bcf430472727d7e"
-  license "MIT"
+  url "https://crates.io/api/v1/crates/loctree/0.8.4/download"
+  sha256 "41d34dbe2ddd748bb0bca4b1b24db7897bd3a49a523f5bfa68d84f67c47dfd0d"
+  license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
 
