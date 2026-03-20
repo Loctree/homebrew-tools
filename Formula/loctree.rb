@@ -1,8 +1,8 @@
 class Loctree < Formula
-  desc "Language-aware codebase analyzer for dead exports and circular imports"
+  desc "Structural code intelligence for AI agents — scan once, query everything"
   homepage "https://github.com/Loctree/Loctree"
-  url "https://crates.io/api/v1/crates/loctree/0.8.4/download"
-  sha256 "41d34dbe2ddd748bb0bca4b1b24db7897bd3a49a523f5bfa68d84f67c47dfd0d"
+  url "https://crates.io/api/v1/crates/loctree/0.8.16/download"
+  sha256 "888e92efb82d051d421830210132ed387d0cd27ebbd9fef858438ff726215426"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
@@ -18,9 +18,9 @@ class Loctree < Formula
       }
     EOS
 
-    output = shell_output("#{bin}/loctree #{testpath}")
+    output = shell_output("#{bin}/loct #{testpath}")
     assert_match "test.ts", output
 
-    assert_match version.to_s, shell_output("#{bin}/loctree --version")
+    assert_match version.to_s, shell_output("#{bin}/loct --version")
   end
 end
